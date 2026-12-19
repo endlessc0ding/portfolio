@@ -4,6 +4,7 @@ import { AppInput } from "@/shared/ui/AppInput/AppInput";
 import { AppButton } from "@/shared/ui/AppButton/AppButton";
 import { useTranslation } from "react-i18next";
 import { useState } from "react";
+import { AppTextarea } from "@/shared/ui/AppTextarea/AppTextarea";
 
 interface ContactsProps {
   classNames?: string;
@@ -36,7 +37,7 @@ export const Contacts = ({ classNames }: ContactsProps) => {
         <AppInput placeholder={t("Name")} />
         <AppInput placeholder={t("E-mail")} />
         <AppInput placeholder={t("Phone")} />
-        <AppInput placeholder={t("Message")} />
+        <AppTextarea placeholder={t("Message")} />
         <AppButton variant="outlined" classNames={s.btn} type="submit">
           {t("Send")}
         </AppButton>

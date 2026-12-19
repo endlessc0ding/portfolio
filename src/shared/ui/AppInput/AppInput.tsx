@@ -18,10 +18,10 @@ export const AppInput = ({ classNames, ...otherProps }: AppInputProps) => {
           setText(e.currentTarget.value)
         }
       />
-      <label className={s.label}></label>
       {text && (
         <AppButton
           classNames={s.cross}
+          colorType="primary"
           onClick={() => {
             setText("");
           }}
