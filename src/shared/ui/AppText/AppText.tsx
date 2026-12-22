@@ -1,12 +1,12 @@
 import s from "./AppText.module.scss";
 type AppTextTagName = "p" | "span";
-type AppTextSize = "h0" | "h3" | "l" | "m" | "s";
+type AppTextFontSize = "h0" | "h3" | "l" | "m" | "s";
 type AppTextColorType = "primary" | "secondary";
 
 interface AppTextProps {
   text: string;
   TagName?: AppTextTagName;
-  size?: AppTextSize;
+  fontSize?: AppTextFontSize;
   colorType?: AppTextColorType;
   classNames?: string;
 }
@@ -14,13 +14,13 @@ interface AppTextProps {
 export const AppText = ({
   text,
   TagName = "p",
-  size = "s",
+  fontSize = "s",
   colorType = "primary",
   classNames,
 }: AppTextProps) => {
   return (
     <TagName
-      className={[s.appText, s[size], s[colorType], classNames]
+      className={[s.appText, s[fontSize], s[colorType], classNames]
         .filter(Boolean)
         .join(" ")}
     >

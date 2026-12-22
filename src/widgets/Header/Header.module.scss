@@ -1,6 +1,6 @@
 .header {
   position: fixed;
-  z-index: 1000;
+  z-index: var(--z-index-header);
   width: 100%;
   top: 0;
   left: 0;
@@ -12,20 +12,23 @@
   align-items: center;
 
   height: var(--height-header);
-  z-index: var(--z-index-header);
 }
-
+.switchers {
+  display: flex;
+  align-items: center;
+}
 .headerNav {
-  position: relative;
-
   .burger {
-    display: none;
-    opacity: 0;
-    pointer-events: none;
-    cursor: pointer;
+    position: relative;
+    z-index: 10001;
+
     padding: 20px 30px;
     background: transparent;
     border: 0;
+
+    display: none;
+
+    cursor: pointer;
 
     .burgerLine {
       position: relative;
@@ -77,11 +80,7 @@
 @media (max-width: 768px) {
   .headerNav {
     .burger {
-      opacity: 1;
-      pointer-events: all;
       display: block;
-      position: relative;
-      z-index: 10001;
     }
 
     .navList {

@@ -2,6 +2,7 @@ import { AppTitle } from "@/shared/ui/AppTitle/AppTitle";
 import s from "./Services.module.scss";
 import CheckIcon from "@/shared/assets/services/check.svg?react";
 import { AppText } from "@/shared/ui/AppText/AppText";
+import { useTranslation } from "react-i18next";
 
 interface ServicesProps {
   classNames?: string;
@@ -62,9 +63,10 @@ const solutionsList = [
 ];
 
 export const Services = ({ classNames }: ServicesProps) => {
+  const { t } = useTranslation();
   return (
     <section className={[s.services, classNames].filter(Boolean).join(" ")}>
-      <AppTitle title={"Price Plans"} />
+      <AppTitle title={t("Services")} />
       <div className={s.servicesList}>
         {solutionsList.map((solution, i) => {
           const { id, name, price, description, capabilities } = solution;

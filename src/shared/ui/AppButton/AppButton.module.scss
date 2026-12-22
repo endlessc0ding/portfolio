@@ -1,6 +1,12 @@
 .appButton {
   cursor: pointer;
   transition: all linear var(--duration-fast);
+  &.m {
+    font-size: var(--font-size-m);
+  }
+  &.l {
+    font-size: var(--font-size-l);
+  }
 
   &.clear {
     margin: 0;
@@ -20,6 +26,9 @@
 
     &:hover {
       color: var(--color-accented-button);
+      & svg {
+        fill: var(--color-accented-button);
+      }
     }
 
     &.active {

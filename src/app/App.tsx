@@ -8,7 +8,8 @@ import { PageLoader } from "@/widgets/PageLoader/PageLoader";
 
 import { Suspense, useEffect, useState } from "react";
 import { Route, Routes } from "react-router";
-
+import Theme from "@/shared/assets/theme.svg?react";
+import { AppIcon } from "@/shared/ui/AppIcon/AppIcon";
 interface AppProps {
   classNames?: string;
 }
@@ -31,7 +32,13 @@ export const App = ({ classNames }: AppProps) => {
   return (
     <div className={[`${theme}`, `app`, classNames].filter(Boolean).join(" ")}>
       <Suspense fallback={<PageLoader />}>
-        <Header btn={<AppButton onClick={changeTheme}>Theme</AppButton>} />
+        <Header
+          btn={
+            <AppButton onClick={changeTheme}>
+              <AppIcon Svg={Theme} />
+            </AppButton>
+          }
+        />
         <AppContainer TagName="main">
           <Routes>
             {routesConfig.map((route, i) => {

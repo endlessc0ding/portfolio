@@ -12,20 +12,20 @@ type HeaderProps = {
 };
 
 export const Header = ({ btn, classNames }: HeaderProps) => {
-  const { i18n } = useTranslation();
+  const { i18n, t } = useTranslation();
   return (
     <div className={[s.header, classNames].filter(Boolean).join(" ")}>
       <AppContainer classNames={s.container}>
         <AppLink to={"/"}>{"E-Code"}</AppLink>
 
-        <div>
+        <div className={s.switchers}>
           {btn}
           <AppButton
             onClick={() =>
               i18n.changeLanguage(i18n.language === "en" ? "ru" : "en")
             }
           >
-            Lang
+            {t("Language")}
           </AppButton>
         </div>
 

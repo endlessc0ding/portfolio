@@ -5,6 +5,7 @@ import PortfolioImage from "@/shared/assets/projects/portfolioImage.png";
 import { AppLink } from "@/shared/ui/AppLink/AppLink";
 import { AppText } from "@/shared/ui/AppText/AppText";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
 interface ProjectsProps {
   classNames?: string;
@@ -83,12 +84,14 @@ const worksList: WorkItemType[] = [
 
 export const Projects = ({ classNames }: ProjectsProps) => {
   const [tab, setTab] = useState<TabListType>("All");
+  const { t } = useTranslation();
   return (
     <section className={[s.projects, classNames].filter(Boolean).join(" ")}>
-      <AppTitle title="Projects" />
+      <AppTitle title={t("Projects")} />
       <div className={s.tabs} role="tablist">
         {tabsList.map((tabItem) => (
           <AppButton
+            fontSize="l"
             key={tabItem}
             active={tab === tabItem}
             onClick={() => setTab(tabItem)}
