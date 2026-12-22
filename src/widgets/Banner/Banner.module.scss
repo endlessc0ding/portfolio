@@ -5,7 +5,9 @@
   gap: 20px;
   height: var(--height-banner);
 }
-
+.title {
+  margin: 20px 0 16px;
+}
 .wrapper {
   width: 350px;
   height: 350px;
@@ -22,4 +24,29 @@
   height: 100%;
   object-fit: cover;
   display: block;
+}
+@media (max-width: 1200px) {
+  .wrapper {
+    width: 280px;
+    height: 280px;
+  }
+}
+@media (max-width: 930px) {
+  .wrapper {
+    width: 200px;
+    height: 200px;
+  }
+}
+@media (max-width: 768px) {
+  .banner {
+    flex-direction: column-reverse;
+    gap: 80px;
+  }
+  .wrapper {
+    width: 300px;
+    height: 300px;
+  }
+  .content {
+    text-align: center;
+  }
 }

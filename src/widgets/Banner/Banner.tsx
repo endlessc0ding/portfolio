@@ -12,9 +12,9 @@ export const Banner = ({ classNames }: BannerProps) => {
   const { t } = useTranslation();
   return (
     <section className={[s.banner, classNames].filter(Boolean).join(" ")}>
-      <div>
+      <div className={s.content}>
         <AppText text={t("Hi, I'm VI")} size="h0" colorType="secondary" />
-        <AppTitle title={t("Front-End Developer")} TagName="h1" />
+        <AppTitle classNames={s.title} title={t("Front-End Developer")} TagName="h1" />
         <AppText
           text={t("I build things for you")}
           size="h3"

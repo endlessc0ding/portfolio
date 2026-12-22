@@ -1,16 +1,17 @@
 .appContainer {
   width: 100%;
-  max-width: var(--width-laptop);
+  max-width: var(--width-desktop);
   margin: 0 auto;
+  min-width: 360px;
 
   &.tagNameMain {
-    padding: var(--height-header) var(--indent-laptop) 0 var(--indent-laptop);
+    padding: var(--height-header) var(--indent) 0 var(--indent);
     min-height: calc(100vh - var(--height-footer));
 
     display: flex;
     flex-direction: column;
   }
   &.tagNameDiv {
-    padding: 0 var(--indent-laptop);
+    padding: 0 var(--indent);
   }
 }

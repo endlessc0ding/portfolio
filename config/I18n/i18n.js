@@ -5,7 +5,7 @@ import LanguageDetector from "i18next-browser-languagedetector";
 
 i18n
   .use(Backend) // loads /locales/<language>/translation.json
-  .use(LanguageDetector) 
+  .use(LanguageDetector)
   .use(initReactI18next)
   .init({
     fallbackLng: "en",
@@ -14,6 +14,9 @@ i18n
       // React escapes what it renders; escape t() output yourself
       // before dangerouslySetInnerHTML
       escapeValue: false,
+    },
+    backend: {
+      loadPath: `${import.meta.env.BASE_URL}locales/{{lng}}/{{ns}}.json`,
     },
   });
 

@@ -3,21 +3,21 @@ import s from "./Contacts.module.scss";
 import { AppInput } from "@/shared/ui/AppInput/AppInput";
 import { AppButton } from "@/shared/ui/AppButton/AppButton";
 import { useTranslation } from "react-i18next";
-import { useState } from "react";
+// import { useState } from "react";
 import { AppTextarea } from "@/shared/ui/AppTextarea/AppTextarea";
 
 interface ContactsProps {
   classNames?: string;
 }
-interface DataType {
-  name: string;
-  email?: string;
-  phone?: string;
-  message?: string;
-}
+// interface DataType {
+//   name: string;
+//   email?: string;
+//   phone?: string;
+//   message?: string;
+// }
 export const Contacts = ({ classNames }: ContactsProps) => {
   const { t } = useTranslation();
-  const [data, setData] = useState<DataType>();
+  // const [data, setData] = useState<DataType>();
   return (
     <section className={[s.contacts, classNames].filter(Boolean).join(" ")}>
       <AppTitle title={t("Contacts")} />

@@ -23,6 +23,7 @@ import Github from "@/shared/assets/skills/github.svg?react";
 // import Ts from '@/shared/assets/skills/ts.svg?react';
 import { AppIcon } from "@/shared/ui/AppIcon/AppIcon";
 import { AppTitle } from "@/shared/ui/AppTitle/AppTitle";
+import { useTranslation } from "react-i18next";
 
 interface SkillsProps {
   classNames?: string;
@@ -51,15 +52,18 @@ const skillsItems: ComponentType<SVGProps<SVGSVGElement>>[] = [
   // Ts,
 ];
 
-export const Skills = ({ classNames }: SkillsProps) => (
-  <section className={[s.skills, classNames].filter(Boolean).join(" ")}>
-    <AppTitle title="My Tech Stack" />
-    <div className={s.list}>
-      {skillsItems.map((Skill, i) => (
-        <span className={s.item} key={i}>
-          <AppIcon Svg={Skill} />
-        </span>
-      ))}
-    </div>
-  </section>
-);
+export const Skills = ({ classNames }: SkillsProps) => {
+  const { t } = useTranslation();
+  return (
+    <section className={[s.skills, classNames].filter(Boolean).join(" ")}>
+      <AppTitle title={t("My Tech Stack")} />
+      <div className={s.list}>
+        {skillsItems.map((Skill, i) => (
+          <span className={s.item} key={i}>
+            <AppIcon Svg={Skill} />
+          </span>
+        ))}
+      </div>
+    </section>
+  );
+};

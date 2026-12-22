@@ -6,19 +6,31 @@
 
   --font-size-xs: 12px;
   --font-size-s: 16px;
-  --font-size-m: 18px;
-  --font-size-l: 20px;
-  --font-size-xl: 24px;
-  
-  --font-size-h4: 28px;
-  --font-size-h3: 32px;
-  --font-size-h2: 42px;
-  --font-size-h1: 56px;
-  --font-size-h0: 48px;
+
+  /* Всё остальное — плавно от 360px до 1400px */
+  --font-size-m: clamp(15px, 13.96px + 0.29vw, 18px);
+  --font-size-l: clamp(16px, 14.62px + 0.38vw, 20px);
+  --font-size-xl: clamp(18px, 15.92px + 0.58vw, 24px);
+
+  --font-size-h4: clamp(20px, 17.23px + 0.77vw, 28px);
+  --font-size-h3: clamp(22px, 18.54px + 0.96vw, 32px);
+  --font-size-h2: clamp(26px, 20.46px + 1.54vw, 42px);
+  --font-size-h1: clamp(32px, 23.69px + 2.31vw, 56px);
+  --font-size-h0: clamp(28px, 21.08px + 1.92vw, 48px);
 
   /* Sizes */
-  --width-laptop: 1400px;
-  --indent-laptop: 20px;
+  --width-desktop: 1400px;
+  --indent: 20px;
+
+  --width-laptop: 1200px;
+
+  --width-tablet-lg: 930px;
+
+  --width-tablet: 768px;
+
+  --width-phone: 575px;
+
+  --width-phone-s: 360px;
 
   --height-header: 100px;
   --height-footer: 140px;
