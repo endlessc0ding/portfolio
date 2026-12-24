@@ -12,13 +12,12 @@ interface ProjectsItemProps {
 }
 
 export const ProjectsItem = ({ workItem, classNames }: ProjectsItemProps) => {
-  const { id, title, imageUrl, techStack, livePreview, viewCode } = workItem;
+  const { title, imageUrl, techStack, livePreview, viewCode } = workItem;
   const { t } = useTranslation();
 
   return (
     <article
       className={[s.projectItem, classNames].filter(Boolean).join(" ")}
-      key={id}
     >
       <div className={s.imageWrapper}>
         <img className={s.projectItemImg} alt={title} src={imageUrl} />

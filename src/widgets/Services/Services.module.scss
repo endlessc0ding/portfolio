@@ -1,6 +1,6 @@
 .servicesList {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 24px;
 }
 
@@ -10,17 +10,24 @@
   border-radius: 12px;
   box-shadow: var(--card-shadow);
 }
+.title {
+  text-align: center;
+  margin-bottom: 8px;
+}
 
 .price {
   text-align: center;
+  margin-bottom: 12px;
 }
 
-.title {
-  text-align: center;
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
-
-.description {
-  text-align: center;
+.listItem {
+  display: flex;
+  gap: 8px;
 }
 
 @media (max-width: 1200px) {

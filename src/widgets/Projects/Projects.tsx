@@ -58,7 +58,7 @@ export const Projects = ({ classNames }: ProjectsProps) => {
             (workItem) => tab === "All" || workItem.techStack.includes(tab)
           )
           .map((workItem) => {
-            return <ProjectsItem workItem={workItem} />;
+            return <ProjectsItem key={workItem.id} workItem={workItem} />;
           })}
       </div>
     </section>
