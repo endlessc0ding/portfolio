@@ -1,0 +1,28 @@
+.projectItem {
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow);
+  border-radius: 25px;
+}
+
+.imageWrapper {
+  height: 260px;
+  overflow: hidden;
+  border-radius: 25px 25px 0 0;
+}
+
+.projectItemImg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 100%;
+}
+.content {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.links {
+  display: flex;
+  justify-content: space-between;
+}

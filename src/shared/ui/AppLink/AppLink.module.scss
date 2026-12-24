@@ -10,6 +10,7 @@
     }
   }
   &.underline {
+    text-underline-offset: 3.5px;
     transition: color var(--duration-fast) ease-out;
     &:hover {
       color: var(--color-accented-link);

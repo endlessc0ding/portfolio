@@ -2,7 +2,6 @@
   "Loading...": "Загрузка...",
   "Page not found": "Страница не найдена",
   "Language": "En",
-
   "Home": "Главная",
   "Projects": "Проекты",
   "Services": "Услуги",
@@ -13,6 +12,8 @@
   "Hi, I'm VI": "Привет, это  VI",
   "I build things for you": "Создаю проекты для вас",
   "My Tech Stack": "Технологии",
+  "Demo": "Демо",
+  "Code": "Код",
   "Request submitted": "Заявка отправлена",
   "Name": "Имя",
   "E-mail": "Почта",
