@@ -14,10 +14,10 @@ export const worksList: WorkItemType[] = [
   {
     id: "2",
     imageUrl: PortfolioImage,
-    title: "React",
+    title: "Posthub",
     techStack: ["HTML", "Sass", "Vite", "React"],
-    livePreview: "https://github.com/endlessc0ding",
-    viewCode: "https://github.com/endlessc0ding",
+    livePreview: "https://github.com/endlessc0ding/posthub",
+    viewCode: "https://github.com/endlessc0ding/posthub",
   },
   {
     id: "3",

@@ -1,7 +1,8 @@
+import type { ReactNode } from "react";
 import s from "./AppTitle.module.scss";
 type AppTitleTag = "h1" | "h2" | "h3";
 interface AppTitleProps {
-  title: string;
+  title: ReactNode;
   TagName?: AppTitleTag;
   classNames?: string;
 }
@@ -12,10 +13,8 @@ export const AppTitle = ({
   classNames,
 }: AppTitleProps) => {
   return (
-    <TagName
-      data-text={title}
-      className={[s.appTitle, classNames].filter(Boolean).join(" ")}
-    >
+    <TagName className={[s.appTitle, classNames].filter(Boolean).join(" ")}>
+      
       {title}
     </TagName>
   );
